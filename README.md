@@ -25,3 +25,7 @@ navigation; authority travels in grants, and a project that keeps spec and
 code in one repository is reviewed identically.
 
 Topic: `xf-project-openxmuscle`.
+
+## Execution capabilities
+
+[Feature 001](specs/001-execution-capabilities/spec.md) and [verification](specs/001-execution-capabilities/quickstart.md).
