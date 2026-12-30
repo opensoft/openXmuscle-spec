@@ -1,0 +1,7 @@
+{
+  "name": "openxmuscle-spec-ci",
+  "private": true,
+  "devDependencies": {
+    "@fission-ai/openspec": "2.4.2"
+  }
+}
